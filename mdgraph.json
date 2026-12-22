@@ -1,0 +1,4 @@
+{
+  "ignore": ["node_modules", ".git", ".obsidian", "dist", "dist-tests"],
+  "checkExternal": false
+}
