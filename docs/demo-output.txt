@@ -1,0 +1,32 @@
+Broken.md — "Broken" · 1 links · 26 words
+Guides/Setup.md — "Setup" · 2 links · 18 words · #guide
+Home.md — "Home" · 2 links · 19 words · #demo #index
+Orphan.md — "Orphan" · 0 links · 17 words
+projects/Alpha.md — "Alpha" · 2 links · 21 words · #project
+
+5 note(s) in /home/hatch/workspace/github-projetos/mdgraph/examples/vault
+
+Notes: 5
+Links: 7
+Broken: 1
+Orphans: 1
+Tags: 4
+Words: 101
+Most linked:
+  Guides/Setup.md (2)
+  Home.md (2)
+  projects/Alpha.md (2)
+Most linking:
+  Guides/Setup.md (2)
+  Home.md (2)
+  projects/Alpha.md (2)
+
+projects/Alpha.md:5 (3 match(es)) Status notes mention the word checklist twice: checklist, checklist. #project
+
+Home.md has 2 backlink(s):
+  Guides/Setup.md
+  projects/Alpha.md
+
+BROKEN Broken.md:3 -> Missing Note [wiki]
+1 broken link(s) in 5 notes.
+check exit code: 1

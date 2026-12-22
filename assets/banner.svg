@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0d1117"/>
+<rect x="40" y="40" width="1120" height="550" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="80" y="115" font-family="monospace" font-size="44" fill="#58a6ff" font-weight="bold">MDGraph 1.0.0</text>
+<text x="80" y="160" font-family="monospace" font-size="24" fill="#c9d1d9">Markdown knowledge-base graph &amp; broken-link checker</text>
+<text x="80" y="225" font-family="monospace" font-size="21" fill="#7ee787">$ mdgraph scan examples/vault</text>
+<text x="80" y="265" font-family="monospace" font-size="20" fill="#c9d1d9">Home.md — "Home" · 2 links · 19 words · #demo #index</text>
+<text x="80" y="300" font-family="monospace" font-size="20" fill="#c9d1d9">projects/Alpha.md — "Alpha" · 2 links · 21 words · #project</text>
+<text x="80" y="355" font-family="monospace" font-size="21" fill="#7ee787">$ mdgraph stats examples/vault</text>
+<text x="80" y="395" font-family="monospace" font-size="20" fill="#c9d1d9">Notes: 5 · Links: 7 · Broken: 1 · Orphans: 1 · Tags: 4 · Words: 101</text>
+<text x="80" y="450" font-family="monospace" font-size="21" fill="#ffa657">$ mdgraph check examples/vault  →  exit 1 (CI gate)</text>
+<text x="80" y="490" font-family="monospace" font-size="20" fill="#ff7b72">BROKEN Broken.md:3 -&gt; Missing Note [wiki]</text>
+<text x="80" y="555" font-family="monospace" font-size="20" fill="#8b949e">TypeScript · Node ≥18 · zero runtime dependencies · 49 tests</text>
+</svg>

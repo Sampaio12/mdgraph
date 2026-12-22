@@ -1,0 +1,35 @@
+{
+  "name": "mdgraph",
+  "version": "1.0.0",
+  "description": "Markdown knowledge-base graph, broken-link checker and search CLI for local notes (wikilinks, backlinks, orphans, tags)",
+  "license": "MIT",
+  "author": "Marcelo Sampaio Rego",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "bin": {
+    "mdgraph": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test dist-tests/tests/*.test.js",
+    "demo": "npm run build && node dist/cli.js scan examples/vault && node dist/cli.js check examples/vault; true"
+  },
+  "keywords": [
+    "markdown",
+    "knowledge-base",
+    "wikilinks",
+    "backlinks",
+    "link-checker",
+    "obsidian",
+    "notes",
+    "graph",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
